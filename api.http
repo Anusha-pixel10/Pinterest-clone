@@ -1,0 +1,33 @@
+### Server check
+GET http://localhost:3000/
+
+### Register user
+POST http://localhost:3000/api/user/register
+Content-Type: application/json
+
+{
+  "name": "akira",
+  "email": "akira@test.com",
+  "password": "123456"
+}
+
+### Login user
+POST http://localhost:3000/api/user/login
+Content-Type: application/json
+
+{
+  "email": "akira@test.com",
+  "password": "123456"
+}
+
+### My profile
+GET http://localhost:3000/api/user/me
+
+### user profile
+GET http://localhost:3000/api/user/69804ac8b4c0d71889a4776f
+
+### follow and unfollow user
+POST http://localhost:3000/api/user/follow/69804ac8b4c0d71889a4776f
+
+### Logout user
+GET http://localhost:3000/api/user/logout
